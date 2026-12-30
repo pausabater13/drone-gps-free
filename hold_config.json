@@ -1,0 +1,14 @@
+{
+ "cam_to_body_deg": -160.0,
+ "flip_x": false,
+ "flip_y": false,
+ "flip_yaw": true,
+ "axes_checked": false,
+ "kp": 3.0,
+ "kd": 2.0,
+ "kyaw": 3.0,
+ "limit": 150,
+ "stale_s": 0.3,
+ "_source": "Hand axis test (M): forward = image (+31,+48) cm, right = image (-65,+9) cm, clockwise turn = yaw_deg -18. Fit (D): cam_to_body -160 deg, not mirrored, residual 13 deg per axis (hand moves). flip_yaw True assumes yaw stick > 500 = clockwise (U until the first motor/hover test). Gains = sim (D).",
+ "_locked": "No autonomous flight yet: axes_checked is false -> H and all missions refused. Re-enable only after the axes are verified."
+}

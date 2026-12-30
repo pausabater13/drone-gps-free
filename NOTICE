@@ -1,0 +1,12 @@
+drone-gps-free
+Copyright (c) 2026 Pau Sabater Nácher. MIT License, see LICENSE.
+
+Third-party notice
+------------------
+depth_model.py re-implements the network architecture of:
+  - DINOv2 (Meta AI), https://github.com/facebookresearch/dinov2, Apache License 2.0
+  - Depth Anything V2, https://github.com/DepthAnything/Depth-Anything-V2, Apache License 2.0
+    (the code and the Small model)
+License text: https://www.apache.org/licenses/LICENSE-2.0
+
+No model weights are distributed with this repository.

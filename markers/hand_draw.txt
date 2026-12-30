@@ -1,0 +1,68 @@
+Hand-drawn markers (DICT_4X4_50). '#' = black, '.' = white.
+Draw a square of 6 x 6 equal cells (e.g. 2.5 cm cells = 15 cm side), fill solid black.
+The outer ring is all black. Leave at least one cell of white paper around the square.
+MEASURE the drawn outer black side and use that as size_m. The first row is the marker top.
+
+id 0
+  # # # # # #
+  # . # . . #
+  # # . # . #
+  # # # . . #
+  # # # . # #
+  # # # # # #
+
+id 1
+  # # # # # #
+  # # # # # #
+  # . . . . #
+  # . # # . #
+  # . # . # #
+  # # # # # #
+
+id 2
+  # # # # # #
+  # # # . . #
+  # # # . . #
+  # # # . # #
+  # . . # . #
+  # # # # # #
+
+id 3
+  # # # # # #
+  # . # # . #
+  # . # # . #
+  # # . # # #
+  # # . . # #
+  # # # # # #
+
+id 4
+  # # # # # #
+  # # . # . #
+  # # . # # #
+  # . # # . #
+  # . . . # #
+  # # # # # #
+
+id 5
+  # # # # # #
+  # # . . . #
+  # . # # . #
+  # . . # # #
+  # . . # . #
+  # # # # # #
+
+id 6
+  # # # # # #
+  # . # # . #
+  # . . . # #
+  # # # . # #
+  # . . . # #
+  # # # # # #
+
+id 7
+  # # # # # #
+  # . . # # #
+  # # . # # #
+  # . . . . #
+  # # # . # #
+  # # # # # #

@@ -1,0 +1,12 @@
+logs/
+models/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.jpg
+*.onnx
+*.pth
+*.safetensors
+vision_helper/objects
+.DS_Store
